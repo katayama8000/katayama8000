@@ -21,6 +21,7 @@
 - https://github.com/katayama8000/scrapbox-manager
 - https://github.com/katayama8000/honoka-app
 - https://github.com/katayama8000/personal-website
+- https://github.com/katayama8000/backlog-document-desktop
 - https://github.com/nulab/backlog-mcp-server
 - https://github.com/nulab/vite4j
 
